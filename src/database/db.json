@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 15",
+    "description": "A powerful smartphone featuring a 6.1-inch Super Retina XDR display, advanced camera system, and A16 Bionic chip.",
+    "price": 799
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24",
+    "description": "A premium Android smartphone with a vibrant AMOLED display, powerful performance, and an advanced multi-camera system.",
+    "price": 899
+  },
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM5",
+    "description": "Premium wireless noise-cancelling headphones offering immersive sound, excellent comfort, and long-lasting battery life.",
+    "price": 399
+  }
+]
