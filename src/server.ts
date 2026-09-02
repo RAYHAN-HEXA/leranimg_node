@@ -1,6 +1,7 @@
 import { createServer, IncomingMessage, Server } from "http";
 import { json } from "stream/consumers";
 import { routeHandler } from "./routes/route";
+import config from "./Config/Config";
 
 
 
@@ -12,6 +13,6 @@ const server : Server = createServer((req :IncomingMessage,res)=>{
 routeHandler(req,res)})
 
 
-server.listen( 5000,() => { 
-    console.log("server is running on port 5000")
+server.listen(config.port, () => { 
+console.log(`the server is running on port ${config.port}`)
 })
